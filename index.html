@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Business Website</title>
+
+</head>
+<body>
+    <!-- simple header with table and font tags for color -->
+    <header>
+        <table width="100%" bgcolor="#4b79a1" cellpadding="20">
+            <tr><td align="center">
+                <h1><font color="white">TechVision Solutions</font></h1>
+                <p><font color="white">Your Partner in Digital Excellence</font></p>
+            </td></tr>
+        </table>
+    </header>
+
+    <!-- navigation using basic links and font color -->
+    <nav>
+        <table width="100%" bgcolor="#333" cellpadding="5">
+            <tr>
+                <td align="center"><a href="#home"><font color="white">Home</font></a></td>
+                <td align="center"><a href="#services"><font color="white">Services</font></a></td>
+                <td align="center"><a href="#products"><font color="white">Products</font></a></td>
+                <td align="center"><a href="#team"><font color="white">Our Team</font></a></td>
+                <td align="center"><a href="#pricing"><font color="white">Pricing</font></a></td>
+                <td align="center"><a href="#contact"><font color="white">Contact</font></a></td>
+            </tr>
+        </table>
+    </nav>
+
+    <main>
+        <section id="home">
+            <h2>Welcome to TechVision Solutions</h2>
+            <p>We provide cutting-edge technology solutions for modern businesses.</p>
+            <p>With over 15 years of experience, we have helped hundreds of companies achieve their digital goals.</p>
+        </section>
+
+        <section id="services">
+            <h2>Our Services</h2>
+            <ul>
+                <li><strong>Web Development</strong> - Custom websites and applications</li>
+                <li><strong>Mobile Apps</strong> - iOS and Android applications</li>
+                <li><strong>Cloud Solutions</strong> - Secure cloud infrastructure</li>
+                <li><strong>Data Analytics</strong> - Business intelligence and insights</li>
+                <li><strong>IT Consulting</strong> - Expert guidance for your business</li>
+                <li><strong>24/7 Support</strong> - Round-the-clock technical support</li>
+            </ul>
+        </section>
+
+        <section id="products">
+            <h2>Featured Products</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Description</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>CloudSync Pro</td>
+                        <td>Enterprise cloud management platform</td>
+                        <td>Available</td>
+                    </tr>
+                    <tr>
+                        <td>DataVault Security</td>
+                        <td>Advanced data protection system</td>
+                        <td>Available</td>
+                    </tr>
+                    <tr>
+                        <td>Analytics Dashboard</td>
+                        <td>Real-time business analytics tool</td>
+                        <td>Available</td>
+                    </tr>
+                    <tr>
+                        <td>AI Assistant Suite</td>
+                        <td>Machine learning integration tools</td>
+                        <td>Coming Soon</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="team">
+            <h2>Meet Our Team</h2>
+            <article>
+                <h3>John Smith</h3>
+                <p><strong>CEO & Founder</strong></p>
+                <p>20+ years in technology leadership</p>
+            </article>
+            <article>
+                <h3>Sarah Johnson</h3>
+                <p><strong>Chief Technology Officer</strong></p>
+                <p>Expert in cloud architecture and DevOps</p>
+            </article>
+            <article>
+                <h3>Michael Chen</h3>
+                <p><strong>Lead Developer</strong></p>
+                <p>Full-stack developer with 10+ years experience</p>
+            </article>
+        </section>
+
+        <section id="pricing">
+            <h2>Our Pricing Plans</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Plan</th>
+                        <th>Price/Month</th>
+                        <th>Features</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Starter</td>
+                        <td>$99</td>
+                        <td>Basic support, 10 projects</td>
+                    </tr>
+                    <tr>
+                        <td>Professional</td>
+                        <td>$299</td>
+                        <td>Priority support, 50 projects</td>
+                    </tr>
+                    <tr>
+                        <td>Enterprise</td>
+                        <td>Custom</td>
+                        <td>Dedicated support, unlimited projects</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Get In Touch</h2>
+            <p>We'd love to hear from you! Fill out the form below:</p>
+            
+            <form>
+                <fieldset>
+                    <legend>Contact Information</legend>
+                    
+                    <label for="name">Full Name:</label>
+                    <input type="text" id="name" name="name" required>
+                    <br><br>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                    <br><br>
+
+                    <label for="phone">Phone Number:</label>
+                    <input type="tel" id="phone" name="phone">
+                    <br><br>
+
+                    <label for="company">Company:</label>
+                    <input type="text" id="company" name="company">
+                    <br><br>
+
+                    <label for="service">Service Interested In:</label>
+                    <select id="service" name="service">
+                        <option value="">-- Select a service --</option>
+                        <option value="web">Web Development</option>
+                        <option value="mobile">Mobile Apps</option>
+                        <option value="cloud">Cloud Solutions</option>
+                        <option value="consulting">IT Consulting</option>
+                    </select>
+                    <br><br>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="5" cols="40" placeholder="Your message here..."></textarea>
+                    <br><br>
+
+                    <label for="subscribe">
+                        <input type="checkbox" id="subscribe" name="subscribe">
+                        Subscribe to our newsletter
+                    </label>
+                    <br><br>
+
+                    <button type="submit">Send Message</button>
+                    <button type="reset">Clear Form</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <section>
+            <h2>Why Choose Us?</h2>
+            <ol>
+                <li>Industry-leading expertise and experience</li>
+                <li>100% customer satisfaction guarantee</li>
+                <li>Competitive pricing with flexible payment plans</li>
+                <li>Dedicated account managers</li>
+                <li>Latest technology and best practices</li>
+                <li>Fast implementation and deployment</li>
+            </ol>
+        </section>
+
+        <section>
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="#services">View Services</a></li>
+                <li><a href="#products">Browse Products</a></li>
+                <li><a href="#pricing">See Pricing</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p><strong>TechVision Solutions</strong> &bull; <a href="mailto:info@techvision.com">info@techvision.com</a> &bull; +1 (800) 123-4567</p>
+            <p>123 Tech Street, Silicon Valley, CA 94025</p>
+            <p>&copy; 2026 TechVision Solutions. All rights reserved.</p>
+            <p>
+                <a href="#home">Back to Top</a> | 
+                <a href="#services">Services</a> | 
+                <a href="#contact">Contact</a>
+            </p>
+        </div>
+    </footer>
+</body>
+</html>
